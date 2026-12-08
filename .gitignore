@@ -1,0 +1,46 @@
+# Gradle
+.gradle/
+build/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Java / JVM
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# IDEs & Editors
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# EGM temporary working artifacts (keeps docs/designs/ and .agents/ tracked)
+# Nota: páginas salvas localmente de URLs externas aprovadas no GoldfishContext (egm-review/egm-review-loop)
+# recebem nomes livres no workspace e devem ser removidas manualmente ou via `git clean -fd` ao resetar o lab.
+concepts_brief.md
+design_draft.md
+discussion_summary.md
+zoom_out_report.md
+comprehension_report.md
+critic_report.md
+intermediate_zoom_out_report.md
+implementation_readiness_report.md
+consolidated_review_report.md
+goldfish_review_report.md
+egm_lite_checklist.md
+egm_lite_alternatives.md
+*_DRIFT_REPORT.md
+scratch/
